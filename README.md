@@ -8,14 +8,9 @@ account.
 The plugin is in [`plugins/dato-capital`](plugins/dato-capital). Its README tells what
 it does, what data it uses and how to get support.
 
-## Install in Claude Code
+## Add it to Claude
 
-```
-/plugin marketplace add DatoCapital/claude-plugin
-/plugin install dato-capital@dato-capital
-```
-
-In Claude on the web, desktop and mobile, add Dato Capital from the Claude directory.
+Add Dato Capital from the Claude directory.
 
 API examples and other tools are in
 [DatoCapital/datocapital-connect](https://github.com/DatoCapital/datocapital-connect).

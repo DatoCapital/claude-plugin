@@ -13,7 +13,7 @@
       "name": "dato-capital",
       "source": "./plugins/dato-capital",
       "description": "Official company records from public business registers in 38 countries: companies, officers and filings. Read-only.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Dato Capital Ltd",
         "email": "service@datocapital.com"

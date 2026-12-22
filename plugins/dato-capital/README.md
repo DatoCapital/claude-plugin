@@ -28,21 +28,21 @@ countries to see all of them.
 
 | Part | What it is |
 |---|---|
-| `.mcp.json` | One remote MCP server: the Dato Capital connector at `https://mcp.datocapital.com/mcp` (Streamable HTTP). |
+| Connector | One remote MCP server: the Dato Capital connector at mcp.datocapital.com (Streamable HTTP). |
 | `skills/company-check` | Instructions to find one company and report its records. |
 | `skills/officer-check` | Instructions to check a named officer, with rules that protect the privacy of the people in the records. |
 | `skills/company-list-matching` | Instructions to match a list of company names to register records. |
 
-The plugin has no hooks, no scripts, no commands and no local code. It runs nothing
-on your computer.
+The plugin holds only these instructions and the address of the connector. It runs
+nothing on your computer.
 
 ## What it connects to and what it sends
 
-- **`https://mcp.datocapital.com/mcp`**, the Dato Capital connector, run by Dato
+- **mcp.datocapital.com**, the Dato Capital connector, run by Dato
   Capital Ltd. Claude sends it the search terms of each tool call: company names,
   registration numbers, officer names, countries and dates. It answers with register
   records.
-- **`https://auth.datocapital.com`**, the Dato Capital sign-in (OAuth 2.0). You sign
+- **auth.datocapital.com**, the Dato Capital sign-in (OAuth 2.0). You sign
   in with your Dato Capital account the first time that Claude uses a tool.
 
 The plugin sends nothing else. It does not read your files, your conversations or
@@ -54,22 +54,15 @@ requested (for example a company id), the result, and the IP address and softwar
 the calling service, for up to 12 months, for security and for the limits of your
 plan. The text of a search is used to answer the call and is not stored. Dato Capital
 does not receive your conversation with Claude. Netamo Systems SL, the parent company of
-Dato Capital Ltd, is the controller of these records. See section 9A of the privacy
-policy: https://en.datocapital.com/privacy-policy.html
+Dato Capital Ltd, is the controller of these records. See section 9A of the Dato Capital
+privacy policy, linked from this plugin's listing.
 
 ## Set up
 
-1. Add the plugin from the Claude directory. In Claude Code you can also add it from
-   this repository:
-
-   ```
-   /plugin marketplace add DatoCapital/claude-plugin
-   /plugin install dato-capital@dato-capital
-   ```
-
+1. Add the plugin from the Claude directory.
 2. Ask a question about a company. Claude asks you to connect Dato Capital.
-3. Sign in with your Dato Capital account, or create one at
-   https://en.datocapital.com. A free account has a small daily number of requests;
+3. Sign in with your Dato Capital account, or create one on the Dato Capital
+   website. A free account has a small daily number of requests;
    the API plans give more.
 
 If you also added the Dato Capital connector on its own, Claude uses the same
@@ -95,8 +88,8 @@ server, so you see one set of tools.
 
 ## Troubleshooting
 
-- **"Sign in required" or 401:** connect Dato Capital again in the connector
-  settings of Claude, and sign in.
+- **"Sign in required" or 401:** connect Dato Capital again in Claude, and sign
+  in.
 - **429 or "limit reached":** your plan's number of requests for the minute, the
   day or the month is used up. The daily number resets at midnight UTC, the monthly
   number on the first day of the month.
@@ -108,10 +101,8 @@ server, so you see one set of tools.
 ## Support
 
 - Email: service@datocapital.com
-- Contact page: https://en.datocapital.com/contact-us.html
-- Connector documentation: https://api.datocapital.com/docs/mcp
-- Terms of service: https://en.datocapital.com/terms-of-service.html
-- Privacy policy: https://en.datocapital.com/privacy-policy.html
+- The support page, the connector documentation, the terms of service and the
+  privacy policy are linked from this plugin's listing.
 
 ## License
 
